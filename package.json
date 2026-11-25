@@ -1,0 +1,14 @@
+{
+  "name": "text-summarizer",
+  "version": "1.0.0",
+  "description": "一个调用 DeepSeek API 的长文本智能摘要 CLI 工具",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "openai": "^4.67.0"
+  }
+}
