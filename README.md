@@ -1,5 +1,7 @@
 # Text Summarizer — 长文本智能摘要 CLI 工具
 
+[![CI](https://github.com/wanningqu/text-summarizer/actions/workflows/ci.yml/badge.svg)](https://github.com/wanningqu/text-summarizer/actions/workflows/ci.yml) [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](#) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 一个基于 Node.js 的命令行工具，调用 **DeepSeek API** 对长文本进行智能摘要。它会自动将超长文本按段落 / 句子切块，逐块请求摘要，最终汇总为一份 Markdown 结果文件。
 
 ## 功能特性
